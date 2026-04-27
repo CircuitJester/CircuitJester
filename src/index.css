@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-surface text-on-surface font-body;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Signature Kinetic Schematic Components */
+@layer components {
+  .ghost-border {
+    @apply border border-primary/15;
+  }
+
+  .signal-glow {
+    @apply shadow-signal-glow;
+  }
+
+  .signal-glow-lg {
+    @apply shadow-signal-glow-lg;
+  }
+
+  .trace-line {
+    @apply h-px bg-gradient-to-r from-transparent via-primary to-transparent;
+  }
+
+  .text-label {
+    @apply text-[10px] font-bold tracking-[0.2em] uppercase font-headline;
+  }
+
+  .text-mono-sm {
+    @apply font-mono text-xs text-outline-variant;
+  }
+
+  .heading-display {
+    @apply font-headline font-black tracking-tighter;
+  }
+
+  .btn-primary {
+    @apply bg-primary-container text-on-primary-container px-6 py-3 rounded-md font-headline font-bold text-xs tracking-widest flex items-center gap-2 hover:signal-glow transition-all active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply border border-outline px-6 py-3 rounded-md font-headline font-bold text-xs tracking-widest flex items-center gap-2 hover:bg-surface-container-high transition-all;
+  }
+
+  .card-glass {
+    @apply backdrop-blur-xl bg-surface-variant/40 border border-primary/10 rounded-xl;
+  }
+
+  .surface-card {
+    @apply bg-surface-container-low rounded-xl ghost-border;
+  }
+}
