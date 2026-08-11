@@ -1,3 +1,5 @@
+![CircuitJester Engineering Banner](src/assets/profile-banner.png)
+
 # Omm Prakash Sahoo
 
 **ECE Student | Embedded Systems | VLSI & Digital Design | Robotics**
@@ -141,7 +143,6 @@ Documentation
 ### VLSI & Digital Design
 
 * Verilog HDL
-* SystemVerilog
 * Icarus Verilog
 * GTKWave
 * Yosys
